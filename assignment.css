@@ -37,9 +37,24 @@ font-size: 80px;
     width: 1600px;
     background-color: aqua;
 }
-.work-container{
+
+.section{
+    display: flex;
+    justify-content: space-around;
+    
+
+}
+.section p{
     text-align: center;
 }
-.work-container h2{
-    font-size: 48px;
+.section h3{
+    text-align: center;
+}
+.section img{
+    display: block;
+    margin: auto;
+}
+
+.work-container-text{
+    text-align: center;
 }
