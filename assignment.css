@@ -58,3 +58,52 @@ font-size: 80px;
 .work-container-text{
     text-align: center;
 }
+
+.solution{
+    width: 1600px;
+    height: 840px;
+     justify-content: center;
+     align-items: center;
+}
+
+.sol-logo-tex{
+    width: 1360px;
+    height: 600px;
+    display: flex;
+    justify-content: space-around;
+   
+}
+
+.sol-log{
+    height: 600px;
+    width: 600px;
+}
+
+.sol-tex ul{
+    list-style-image:url(images/CheckCircle.png);
+    margin-left:0px;
+}
+
+.abovefooterinside{
+    text-align: center;
+    height: 384px;
+    width: 1360px;
+}
+
+
+.abovefooter{
+    height: 506px;
+    width: 1600px;
+}
+
+.footer{
+    background-color: #001931;
+    height: 368px;
+    width: 1600px;
+}
+
+.logo-social{
+    height: 64px;
+    width: 1360px;
+   padding-top: 140px;
+}
